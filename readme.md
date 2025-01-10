@@ -1,15 +1,14 @@
-### Задача. Spring Bean Validation
+### Задача. Spring Rest Controller
 
 #### Необходимо
 
-> Добавить несколько правил с помощью Bean Validation
+Написать рест-контроллер для вет-клиники с CRUD методами:
+1. Список пациентов
+2. Одного пациента по ID
+3. Создать одного пациента
+4. Обновить одного пациента по ID
+5. Удалить пациента по ID
 
-1. Поля `nickname` и `type` сделать обязательными для заполнения
-2. добавить проверку на уникальность пациентов по полям `nickname` и `type`, т.е. двух одинаковых котиков Робертов быть
-   не может, но могут быть одновременно котик и пёсик по кличке Роберт
+[@Controller and @RestController Annotations](https://www.baeldung.com/spring-controller-vs-restcontroller)
 
-#### Дополнительная информация
-
-[Validation with Spring Boot - the Complete Guide](https://reflectoring.io/bean-validation-with-spring-boot)
-
-[Jakarta Bean Validation built-in constraints & Hibernate Additional Constraints](https://docs.jboss.org/hibernate/stable/validator/reference/en-US/html_single/#section-builtin-constraints)
+[Пример контроллера - Пункт 5](https://www.baeldung.com/building-a-restful-web-service-with-spring-and-java-based-configuration)
