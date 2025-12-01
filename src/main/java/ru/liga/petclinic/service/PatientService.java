@@ -31,4 +31,8 @@ public class PatientService {
         return patientRepository.update(id, patientDto)
                 .orElseThrow(() -> new PatientNotFoundException(id));
     }
+
+    public void delete(Long id) {
+        patientRepository.deleteById(id);
+    }
 }

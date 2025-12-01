@@ -47,6 +47,10 @@ public class PatientInMemoryRepository {
                 .map(oldPatient -> oldPatient.setDescription(newPatient.getDescription()));
     }
 
+    public void deleteById(Long id) {
+        patients.removeIf(patientDto -> patientDto.getId().equals(id));
+    }
+
     private Long getNextId() {
         return patients.stream().mapToLong(PatientDto::getId).max().orElse(1L) + 1;
     }
